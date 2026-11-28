@@ -14,3 +14,7 @@ npm run deploy
 ```
 
 The Worker's address is its `workers.dev` URL, which is what the Grafana channel is configured with.
+
+## Deploys
+
+Pushes to `main` deploy automatically (Cloudflare Workers Builds). `npm test` runs in GitHub Actions on every push.
