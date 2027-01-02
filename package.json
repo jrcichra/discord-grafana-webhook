@@ -12,5 +12,8 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "test": "tsx --test test/*.test.ts"
+  },
+  "overrides": {
+    "ws": "8.23.4"
   }
 }
